@@ -1,9 +1,9 @@
 Summary: Anthy (Japanese IM) plugin for fcitx
 Name: fcitx-anthy
 Version: 0.2.4
-Release: 1
+Release: 2
 Source0: https://github.com/fcitx/fcitx-anthy/archive/refs/tags/%{version}.tar.gz
-URL: https://fcitx.googlecode.com/
+URL: https://github.com/fcitx/fcitx-anthy
 License: GPLv2
 Group: System/Internationalization
 BuildRequires: cmake
